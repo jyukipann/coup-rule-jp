@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b1320">
+<meta name="color-scheme" content="light dark">
+<title>Coup（クー）ルール解説</title>
+<meta name="description" content="ブラフと駆け引きのカードゲーム Coup のルールを、スマホで読みやすい日本語でまとめた非公式ページ。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <p class="kicker">非公式ルール解説</p>
+  <h1>Coup <small>クー</small></h1>
+  <p class="lead">ウソをついて、ウソを見破る。<br>最後まで生き残った1人が勝ち。</p>
+  <ul class="facts">
+    <li><b>2〜6</b>人</li>
+    <li><b>約15</b>分</li>
+    <li><b>10</b>歳〜</li>
+  </ul>
+</header>
+
+<nav class="toc" aria-label="目次">
+  <ul>
+    <li><a href="#goal">目的</a></li>
+    <li><a href="#setup">準備</a></li>
+    <li><a href="#turn">手番</a></li>
+    <li><a href="#cards">5人の登場人物</a></li>
+    <li><a href="#actions">行動の一覧</a></li>
+    <li><a href="#challenge">チャレンジ</a></li>
+    <li><a href="#block">ブロック</a></li>
+    <li><a href="#lose">影響力を失う</a></li>
+    <li><a href="#flow">解決の順番</a></li>
+    <li><a href="#tips">コツとよくある疑問</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section id="goal">
+  <h2>目的</h2>
+  <p>あなたは、権力争いの中にいる貴族です。手元の<b>伏せカード</b>は、あなたの<b>影響力</b>。カードを2枚とも公開させられたら、脱落です。</p>
+  <p class="big">最後まで、影響力が残っていた人が勝ちです。</p>
+  <p>カードの正体は、本人しか知りません。本当は持っていないカードを「持っている」と言い張って（ブラフ）構いません。ただし、見破られると痛い目にあいます。</p>
+</section>
+
+<section id="setup">
+  <h2>準備</h2>
+  <ol class="steps">
+    <li><b>キャラクターカード15枚</b>（5種類×各3枚）をよく混ぜ、各プレイヤーに<b>2枚ずつ、伏せて</b>配る。自分のカードは、自分だけが見る。</li>
+    <li>残りのカードは、<b>山札</b>（宮廷）として中央に伏せて置く。</li>
+    <li>各プレイヤーは、<b>コイン2枚</b>を受け取る。コインは、いつでも数えられるように、手前に見える形で置く。残りのコインは、場の中央に置く。</li>
+    <li>最初の手番のプレイヤーを決める。</li>
+  </ol>
+  <div class="note">
+    <b>2人で遊ぶとき</b>
+    先手のプレイヤーだけ、最初のコインを<b>1枚</b>にします（後手は2枚）。先手が有利になりすぎるのを防ぐためです。
+  </div>
+  <p class="small">コインの枚数は、<b>公開情報</b>です。聞かれたら答えます。カードの中身は<b>非公開情報</b>です。</p>
+</section>
+
+<section id="turn">
+  <h2>手番</h2>
+  <p>時計回りに、手番が回ります。自分の手番では、次の3種類から、<b>行動を1つだけ</b>選びます。</p>
+  <ul class="kinds">
+    <li><b>一般行動</b>　どのカードも要らない。いつでもできる。</li>
+    <li><b>キャラクター行動</b>　あるキャラクターの力を、<em>持っていると宣言して</em>使う。本当に持っていなくてもよい。</li>
+    <li><b>クー</b>　7コインを払って、相手を1人攻撃する。</li>
+  </ul>
+  <div class="warn">
+    <b>10コイン以上持って手番が始まったら、必ず「クー」をします。</b>
+    他の行動は選べません。
+  </div>
+  <p>行動を宣言すると、ほかのプレイヤーが、<a href="#challenge">チャレンジ</a>や<a href="#block">ブロック</a>をするかもしれません。誰も何もしなければ、行動は成功です。</p>
+</section>
+
+<section id="cards">
+  <h2>5人の登場人物</h2>
+  <p>カードは5種類。それぞれ、<b>使える行動</b>と<b>防げる行動</b>があります。</p>
+
+  <article class="card duke">
+    <h3>公爵 <small>Duke</small></h3>
+    <dl>
+      <dt>行動</dt><dd><b>徴税</b>：コインを<b>3枚</b>もらう</dd>
+      <dt>防ぐ</dt><dd><b>外国援助</b>を、ブロックできる</dd>
+    </dl>
+  </article>
+
+  <article class="card assassin">
+    <h3>暗殺者 <small>Assassin</small></h3>
+    <dl>
+      <dt>行動</dt><dd><b>暗殺</b>：<b>3コイン</b>を払い、相手1人の影響力を1つ失わせる</dd>
+      <dt>防ぐ</dt><dd>—</dd>
+    </dl>
+  </article>
+
+  <article class="card captain">
+    <h3>隊長 <small>Captain</small></h3>
+    <dl>
+      <dt>行動</dt><dd><b>強奪</b>：相手1人から、コインを<b>2枚</b>奪う</dd>
+      <dt>防ぐ</dt><dd><b>強奪</b>を、ブロックできる</dd>
+    </dl>
+  </article>
+
+  <article class="card ambassador">
+    <h3>大使 <small>Ambassador</small></h3>
+    <dl>
+      <dt>行動</dt><dd><b>交換</b>：山札から2枚引いて、手札と入れ替えられる</dd>
+      <dt>防ぐ</dt><dd><b>強奪</b>を、ブロックできる</dd>
+    </dl>
+  </article>
+
+  <article class="card contessa">
+    <h3>女伯爵 <small>Contessa</small></h3>
+    <dl>
+      <dt>行動</dt><dd>—</dd>
+      <dt>防ぐ</dt><dd><b>暗殺</b>を、ブロックできる</dd>
+    </dl>
+  </article>
+
+  <p class="small">日本語の呼び名は、製品の版によって違うことがあります。このページでは、上の名前に統一しています。</p>
+</section>
+
+<section id="actions">
+  <h2>行動の一覧</h2>
+
+  <h3>一般行動（カード不要）</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>行動</th><th>内容</th><th>止められる？</th></tr></thead>
+    <tbody>
+      <tr><th>収入</th><td data-label="内容">コイン<b>＋1</b></td><td data-label="止められる？">止められない</td></tr>
+      <tr><th>外国援助</th><td data-label="内容">コイン<b>＋2</b></td><td data-label="止められる？">公爵でブロックされることがある</td></tr>
+      <tr><th>クー</th><td data-label="内容"><b>7コイン</b>を払い、相手1人の影響力を1つ失わせる</td><td data-label="止められる？">止められない（ブロックもチャレンジも不可）</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>キャラクター行動（宣言して使う）</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>宣言</th><th>行動</th><th>ブロックできるのは</th></tr></thead>
+    <tbody>
+      <tr><th>公爵</th><td data-label="行動">徴税：コイン<b>＋3</b></td><td data-label="ブロックできるのは">—</td></tr>
+      <tr><th>暗殺者</th><td data-label="行動">暗殺：<b>3コイン</b>を払い、相手1人の影響力を1つ失わせる</td><td data-label="ブロックできるのは">狙われた本人が、<b>女伯爵</b>を宣言</td></tr>
+      <tr><th>隊長</th><td data-label="行動">強奪：相手1人から、コイン<b>2枚</b>を奪う</td><td data-label="ブロックできるのは">狙われた本人が、<b>隊長</b>または<b>大使</b>を宣言</td></tr>
+      <tr><th>大使</th><td data-label="行動">交換：山札から<b>2枚</b>引き、手札とあわせた中から、元の枚数だけ残す。残りは山札に戻して混ぜる</td><td data-label="ブロックできるのは">—</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <ul class="small bullets">
+    <li><b>強奪</b>で、相手のコインが1枚だけなら、1枚だけ奪います。</li>
+    <li><b>大使の交換</b>は、引いた2枚を、1枚も使わなくても構いません。戻すときは、<b>引く前と同じ枚数の手札</b>になるようにします。</li>
+    <li><b>暗殺</b>の3コインは、行動を宣言したときに払います。</li>
+  </ul>
+</section>
+
+<section id="challenge">
+  <h2>チャレンジ</h2>
+  <p>誰かが「<b>私は〇〇を持っている</b>」と宣言して行動したとき、ほかのプレイヤーは、それを<b>ウソだと疑って</b>、「チャレンジ！」と言えます。</p>
+  <p>自分に関係のない行動でも、誰でも、チャレンジできます。</p>
+
+  <div class="fork">
+    <div class="fork-case ok">
+      <h4>宣言した人が、本当に持っていた</h4>
+      <ol>
+        <li>宣言した人は、そのカードを見せる。</li>
+        <li><b>チャレンジした人</b>が、影響力を1つ失う。</li>
+        <li>見せたカードは、山札に戻して混ぜ、新しく1枚引く。</li>
+        <li>行動は、そのまま続く。</li>
+      </ol>
+    </div>
+    <div class="fork-case ng">
+      <h4>宣言した人は、持っていなかった</h4>
+      <ol>
+        <li><b>宣言した人</b>が、影響力を1つ失う。</li>
+        <li>行動は、<b>失敗</b>する。</li>
+        <li>払ったコインは、<b>返ってくる</b>。</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>チャレンジできないもの</b>
+    収入・外国援助・クーのような、カードを使わない一般行動には、チャレンジできません。チャレンジできるのは、<b>キャラクターの宣言</b>（行動、またはブロック）だけです。
+  </div>
+  <p class="small">チャレンジは、行動やブロックの効果が出る<b>前に</b>、先に解決します。</p>
+</section>
+
+<section id="block">
+  <h2>ブロック</h2>
+  <p>ほかのプレイヤーの行動を、<b>キャラクターの力を宣言して</b>、止められます。これが、ブロックです。</p>
+
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>止める行動</th><th>宣言するカード</th><th>誰がブロックできる？</th></tr></thead>
+    <tbody>
+      <tr><th>外国援助</th><td data-label="宣言するカード">公爵</td><td data-label="誰がブロックできる？"><b>誰でも</b></td></tr>
+      <tr><th>暗殺</th><td data-label="宣言するカード">女伯爵</td><td data-label="誰がブロックできる？">狙われた<b>本人だけ</b></td></tr>
+      <tr><th>強奪</th><td data-label="宣言するカード">隊長 または 大使</td><td data-label="誰がブロックできる？">奪われる<b>本人だけ</b></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <ul class="bullets">
+    <li>ブロックにも、<b>チャレンジ</b>ができます（誰でも）。</li>
+    <li>ブロックが、チャレンジされなければ、ブロックは<b>そのまま成功</b>します。行動は、実行されません。</li>
+    <li><b>暗殺がブロックされた</b>場合、払った3コインは、<b>返ってきません</b>。</li>
+  </ul>
+</section>
+
+<section id="lose">
+  <h2>影響力を失う</h2>
+  <ul class="bullets">
+    <li>影響力を失うときは、<b>自分で選んだ1枚</b>を、表向きにして、手前に置きます。</li>
+    <li>表向きのカードは、もう使えません。ただし、何のカードが失われたかは、全員に見えます。</li>
+    <li><b>2枚とも</b>表向きになったら、脱落です。持っているコインは、場の中央に戻します。</li>
+  </ul>
+
+  <div class="warn">
+    <b>二重に失うことがあります。</b>
+    暗殺者を持っている人に、<b>暗殺の対象者がチャレンジして、負けた</b>場合は、チャレンジの負けで1つ、暗殺で1つ、あわせて<b>2つ</b>失います。
+    女伯爵だとウソをついてブロックし、チャレンジされて見破られたときも、同じです。
+  </div>
+</section>
+
+<section id="flow">
+  <h2>解決の順番</h2>
+  <p>迷ったときは、この順で、考えます。</p>
+  <ol class="flow">
+    <li><b>行動を宣言する</b><br><small>手番のプレイヤーが、行動を1つ選ぶ。カードが必要なら、そのキャラクターを宣言する。</small></li>
+    <li><b>チャレンジ？</b><br><small>キャラクター行動なら、誰でもチャレンジできる。あれば、先にここで解決する。行動した側が負けたら、行動は失敗して終わり。</small></li>
+    <li><b>ブロック？</b><br><small>ブロックできる人が、ブロックを宣言する。なければ、行動が実行される。</small></li>
+    <li><b>ブロックへのチャレンジ？</b><br><small>ブロックにも、誰でもチャレンジできる。ブロックした側が負けたら、ブロックは無効になり、行動が実行される。</small></li>
+    <li><b>行動を実行する</b><br><small>ブロックされなかった、または、ブロックが破られた行動を、実行する。</small></li>
+  </ol>
+</section>
+
+<section id="tips">
+  <h2>コツとよくある疑問</h2>
+
+  <details>
+    <summary>最初の手番は、何をすればいい？</summary>
+    <p>多くの場合、<b>徴税</b>（公爵）が、おすすめです。コインを3枚もらえて、強い手だからです。持っていなくても、ブラフとして使えます。</p>
+  </details>
+
+  <details>
+    <summary>ブラフは、何度しても、いい？</summary>
+    <p>いくらでも、構いません。ただし、見破られるたびに、影響力が1つ減ります。<b>一度でも宣言したカードは、全員の記憶に残ります</b>。同じカードを何度も宣言すると、本当に持っているように見えますが、狙われやすくもなります。</p>
+  </details>
+
+  <details>
+    <summary>全員がブロックやチャレンジをしないと、どうなる？</summary>
+    <p>行動は、そのまま成功します。ウソでも、見破られなければ、成功です。</p>
+  </details>
+
+  <details>
+    <summary>誰を狙えばいい？</summary>
+    <p>コインを溜めている人は、危険です。<b>クー</b>（7コイン）と<b>暗殺</b>（3コイン）を使える人を、先に狙うと、安全になります。ただし、狙いすぎると、自分が狙われる側になるので、注意してください。</p>
+  </details>
+
+  <details>
+    <summary>コインは、どこから取る？</summary>
+    <p>コインは、場の中央（銀行）から取ります。払うコインは、銀行に戻します。</p>
+  </details>
+
+  <details>
+    <summary>10コイン以上のとき、本当にクーしかできない？</summary>
+    <p>はい。手番の開始時に10コイン以上なら、行動は<b>クーだけ</b>です。資料によっては「7コイン以上」と書かれていることがありますが、基本版は<b>10コイン</b>が基準です。</p>
+  </details>
+</section>
+
+</main>
+
+<footer>
+  <p><b>これは非公式の解説ページです。</b>ルールの要点を、独自の言葉でまとめたもので、公式のルールブックの翻訳ではありません。細かい解釈や、版による違いは、お手元の公式ルールブックを優先してください。</p>
+  <p class="small">Coup は Indie Boards &amp; Cards 社のゲームです。このページは、同社・関係者とは、関係がありません。</p>
+</footer>
+
+</body>
+</html>
