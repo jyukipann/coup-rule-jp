@@ -110,3 +110,4 @@ footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 18px 0 40
   body { font-size: 17px; }
   .fork { grid-template-columns: 1fr 1fr; }
 }
+th small { color: var(--muted); font-weight: 400; font-size: .8em; margin-left: 4px; }
